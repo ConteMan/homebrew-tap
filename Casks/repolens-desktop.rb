@@ -1,6 +1,6 @@
 cask "repolens-desktop" do
-  version "1.10.0"
-  sha256 "d608b146acbeedce15d0d731d8addc605dca0b6abbb194b8aadc0ef6c214bd24"
+  version "1.11.0"
+  sha256 "3580933c112aca5a80508a48b4d2e70123d3639fab4c262f417751dbe1bcd5f6"
 
   url "https://github.com/ConteMan/repolens/releases/download/v#{version}/repolens-#{version}.dmg"
   name "Repolens"
