@@ -1,19 +1,19 @@
 {
-    "version": "1.12.0",
+    "version": "1.12.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ConteMan/repolens/releases/download/v1.12.0/repolens_1.12.0_windows_amd64.zip",
+            "url": "https://github.com/ConteMan/repolens/releases/download/v1.12.1/repolens_1.12.1_windows_amd64.zip",
             "bin": [
                 "repolens.exe"
             ],
-            "hash": "f6e47b323f79d3feacfbb74a6c765933208e9ae666b5017ab3346efdbcc4bc8b"
+            "hash": "531c5b7121caca521405478e99bc2eb3800179de2356624195581ab833c79f10"
         },
         "arm64": {
-            "url": "https://github.com/ConteMan/repolens/releases/download/v1.12.0/repolens_1.12.0_windows_arm64.zip",
+            "url": "https://github.com/ConteMan/repolens/releases/download/v1.12.1/repolens_1.12.1_windows_arm64.zip",
             "bin": [
                 "repolens.exe"
             ],
-            "hash": "c1012e7d9170e82f65ee3a65e913591d7ebf2f35877b5623ec6eda3585a5b45b"
+            "hash": "ed96124879b4d2e1765befd2448a9199a476a929f11858534e35620cb313f282"
         }
     },
     "homepage": "https://github.com/ConteMan/repolens",
